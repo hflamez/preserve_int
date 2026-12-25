@@ -1,0 +1,52 @@
+/* Lowest priority first. Feature styles are unlayered, so they always override shared UI. */
+@layer base, ui;
+
+:root {
+  color-scheme: light;
+
+  --forest: #07321d;
+  --deep: #04200f;
+  --parch: #f4e3c6;
+  --espresso: #3b2618;
+  --saddle: #8c532b;
+  --caramel: #c28956;
+  --sand: #e8d7bb;
+  --surface: #fbf7f0;
+  --line: #d9c3a0;
+  --muted: #5e4a3a;
+  --cream: #eadbc0;
+  --danger: #9b2c1f;
+
+  --font-display: var(--font-barlow), Impact, sans-serif;
+  --font-body: var(--font-inter), system-ui, sans-serif;
+  --font-serif: var(--font-newsreader), Georgia, serif;
+
+  --gutter: clamp(20px, 5vw, 96px);
+  --radius-lg: 24px;
+  --radius-md: 20px;
+  --radius-sm: 16px;
+  --radius-pill: 999px;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+/* Contextual colours. A section sets its tone; components only read these. */
+:root,
+[data-tone='light'] {
+  --tone-text: var(--espresso);
+  --tone-heading: var(--forest);
+  --tone-accent: var(--saddle);
+  --tone-accent-hover: var(--espresso);
+}
+
+[data-tone='dark'] {
+  --tone-text: var(--parch);
+  --tone-heading: var(--parch);
+  --tone-accent: var(--caramel);
+  --tone-accent-hover: var(--parch);
+}
+
+@layer base {
+  [data-tone] {
+    color: var(--tone-text);
+  }
+}

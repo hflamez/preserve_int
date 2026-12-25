@@ -1,0 +1,8 @@
+.handle {
+  color: var(--forest);
+  font-family: var(--font-display);
+  font-size: 24px;
+}
+.link {
+  font-weight: 600;
+}

@@ -1,0 +1,16 @@
+.grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgb(244 227 198 / 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(244 227 198 / 0.06) 1px, transparent 1px);
+  background-size: 64px 64px;
+  mask-image: radial-gradient(ellipse at 70% 30%, #000 10%, transparent 70%);
+  pointer-events: none;
+  animation: drift 18s linear infinite;
+}
+@keyframes drift {
+  to {
+    background-position: 64px 64px;
+  }
+}

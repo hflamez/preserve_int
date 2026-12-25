@@ -1,0 +1,66 @@
+.picker {
+  display: flex;
+  grid-column: 1 / -1;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.picker > [role='group'] {
+  align-self: flex-start;
+}
+.legend {
+  padding: 0 0 10px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.hint {
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 400;
+}
+.drop {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 140px;
+  padding: 20px;
+  border: 2px dashed var(--line);
+  border-radius: 14px;
+  background: #fff;
+  color: var(--muted);
+  font-size: 15px;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.drop:hover {
+  border-color: var(--caramel);
+}
+.drop:has(:focus-visible) {
+  outline: 3px solid var(--caramel);
+  outline-offset: 3px;
+}
+/* Invisible but covering the box, so the browser handles both clicks and dropped files. */
+.drop input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+.drop svg {
+  color: var(--saddle);
+}
+.drop b {
+  color: var(--forest);
+}
+.error {
+  color: var(--danger);
+  font-size: 14px;
+  font-weight: 600;
+}

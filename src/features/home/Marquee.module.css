@@ -1,0 +1,31 @@
+.marquee {
+  overflow: hidden;
+  padding: 18px 0;
+  background: var(--caramel);
+  color: var(--deep);
+  white-space: nowrap;
+}
+.track {
+  display: inline-flex;
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  animation: scroll 64s linear infinite;
+}
+.word::after {
+  content: '·';
+  padding-inline: 48px;
+  -webkit-text-stroke: 0;
+  color: var(--deep);
+}
+.word:nth-child(even) {
+  color: transparent;
+  -webkit-text-stroke: 1.5px var(--deep);
+}
+@keyframes scroll {
+  to {
+    transform: translateX(-50%);
+  }
+}

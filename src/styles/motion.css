@@ -1,0 +1,111 @@
+/* Global motion vocabulary: entrance classes and pointer-driven data attributes. */
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+}
+
+@keyframes ken {
+  from {
+    transform: scale(1.03);
+  }
+  to {
+    transform: scale(1.14) translate(-1.5%, -1%);
+  }
+}
+
+.rise {
+  animation: rise 1s var(--ease) both;
+}
+.rise-1 {
+  animation-delay: 0.15s;
+}
+.rise-2 {
+  animation-delay: 0.3s;
+}
+.rise-3 {
+  animation-delay: 0.45s;
+}
+.rise-4 {
+  animation-delay: 0.6s;
+}
+
+.ken {
+  animation: ken 26s ease-in-out infinite alternate;
+}
+
+@supports (animation-timeline: view()) {
+  .reveal {
+    animation: rise linear both;
+    animation-timeline: view();
+    animation-range: entry 0% cover 22%;
+  }
+}
+
+/* Cards that lift and tilt towards the pointer (see PointerEffects). */
+[data-lift] {
+  transition:
+    transform 0.4s var(--ease),
+    box-shadow 0.4s;
+}
+[data-lift]:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 28px 48px -28px rgb(7 50 29 / 0.55);
+}
+
+/* Cards lit by a spotlight that follows the pointer (see PointerEffects). */
+[data-spot] {
+  position: relative;
+  isolation: isolate;
+}
+
+@media (hover: hover) {
+  [data-spot]::after,
+  [data-spot]::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    opacity: 0;
+    transition: opacity 0.35s;
+    pointer-events: none;
+  }
+  [data-spot]::after {
+    z-index: 2;
+    background: radial-gradient(
+      420px circle at var(--pointer-x, 50%) var(--pointer-y, 50%),
+      rgb(194 137 86 / 0.22),
+      transparent 45%
+    );
+  }
+  [data-spot]::before {
+    z-index: 3;
+    padding: 1px;
+    background: radial-gradient(
+      300px circle at var(--pointer-x, 50%) var(--pointer-y, 50%),
+      rgb(194 137 86 / 0.9),
+      transparent 60%
+    );
+    mask:
+      linear-gradient(#000 0 0) content-box exclude,
+      linear-gradient(#000 0 0);
+  }
+  [data-spot]:hover::after,
+  [data-spot]:hover::before {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}

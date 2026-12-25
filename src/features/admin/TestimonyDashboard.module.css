@@ -1,0 +1,111 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+.title {
+  font-size: clamp(32px, 3vw, 44px);
+}
+.bell {
+  position: relative;
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--admin-line);
+  border-radius: var(--radius-pill);
+  background: #fff;
+  cursor: pointer;
+}
+.badge {
+  position: absolute;
+  top: -3px;
+  right: -3px;
+  display: grid;
+  place-items: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  border-radius: var(--radius-pill);
+  background: #b4472f;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+}
+.statuses {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  border-bottom: 1px solid var(--admin-line);
+}
+.statuses button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 14px;
+  border: 0;
+  border-bottom: 2.5px solid transparent;
+  background: transparent;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.statuses button[aria-pressed='true'] {
+  border-bottom-color: var(--caramel);
+  color: var(--forest);
+}
+.statuses span {
+  padding: 1px 8px;
+  border-radius: var(--radius-pill);
+  background: #ede3d2;
+  color: var(--espresso);
+  font-size: 12px;
+}
+.bulk {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: var(--forest);
+  color: var(--parch);
+  font-size: 14px;
+}
+.bulk button {
+  min-height: 38px;
+  padding: 0 14px;
+  border: 1px solid rgb(244 227 198 / 0.4);
+  border-radius: var(--radius-pill);
+  background: transparent;
+  font-weight: 600;
+  cursor: pointer;
+}
+.bulk .clear {
+  border-color: transparent;
+}
+.footnote {
+  color: var(--muted);
+  font-size: 13px;
+}
+.toast {
+  position: fixed;
+  z-index: 90;
+  top: 20px;
+  right: 18px;
+  max-width: 360px;
+  padding: 16px 18px;
+  border: 1px solid rgb(194 137 86 / 0.4);
+  border-radius: 14px;
+  background: var(--forest);
+  box-shadow: 0 20px 40px -20px rgb(0 0 0 / 0.6);
+  color: var(--parch);
+  font-size: 14.5px;
+}
+.toast:empty {
+  visibility: hidden;
+}

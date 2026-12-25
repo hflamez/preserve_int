@@ -1,0 +1,44 @@
+.title {
+  max-width: 1200px;
+  font-size: clamp(46px, 10vw, 156px);
+  line-height: 0.9;
+}
+.verse {
+  max-width: 720px;
+}
+.chip,
+.chip:hover {
+  position: absolute;
+  z-index: 2;
+  top: 28px;
+  right: var(--gutter);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 20px 8px 8px;
+  border-radius: var(--radius-pill);
+  background: rgb(244 227 198 / 0.14);
+  color: var(--parch);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+.chip:hover {
+  background: rgb(244 227 198 / 0.22);
+}
+.chipIcon {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-pill);
+  background: var(--caramel);
+  color: var(--deep);
+}
+@media (max-width: 560px) {
+  .chip {
+    top: 18px;
+  }
+}

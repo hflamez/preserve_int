@@ -1,0 +1,9 @@
+.title {
+  font-size: clamp(60px, 10vw, 150px);
+}
+.facts {
+  gap: 28px;
+}
+.facts b {
+  color: var(--caramel);
+}

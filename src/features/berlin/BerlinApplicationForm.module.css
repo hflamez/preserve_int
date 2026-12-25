@@ -1,0 +1,8 @@
+.placeholder {
+  grid-column: 1 / -1;
+  padding: 18px;
+  border: 2px dashed var(--line);
+  border-radius: 12px;
+  color: var(--muted);
+  font-size: 15px;
+}

@@ -1,0 +1,18 @@
+.note {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 18px 20px;
+  border-radius: var(--radius-sm);
+  background: var(--sand);
+  font-size: 15.5px;
+}
+.note svg {
+  flex: none;
+  color: var(--saddle);
+}
+.roles {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}

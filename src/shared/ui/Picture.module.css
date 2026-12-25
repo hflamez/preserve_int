@@ -1,0 +1,45 @@
+@layer ui {
+  .picture {
+    position: relative;
+    overflow: hidden;
+    border-radius: var(--radius-lg);
+    background: var(--forest);
+  }
+  .picture::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, transparent, rgb(244 227 198 / 0.1) 50%, transparent 52%) 0 -120% / 100% 220% no-repeat;
+    pointer-events: none;
+    transition: background-position 1.1s ease;
+  }
+  .picture:hover::after {
+    background-position: 0 120%;
+  }
+  .image {
+    object-fit: cover;
+  }
+  @supports (animation-timeline: view()) {
+    .image {
+      animation: parallax linear both;
+      animation-timeline: view();
+      animation-range: cover;
+    }
+  }
+  @keyframes parallax {
+    from {
+      transform: scale(1.12) translateY(-4%);
+    }
+    to {
+      transform: scale(1.12) translateY(4%);
+    }
+  }
+  .picture .badge {
+    position: absolute;
+    z-index: 1;
+    top: 22px;
+    left: 22px;
+    background: var(--caramel);
+    color: var(--deep);
+  }
+}

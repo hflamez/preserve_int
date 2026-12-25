@@ -1,0 +1,33 @@
+.aims {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.aim {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: baseline;
+  gap: 18px;
+  font-family: var(--font-serif);
+  font-size: clamp(20px, 1.8vw, 25px);
+  font-style: italic;
+  line-height: 1.45;
+}
+.verb {
+  min-width: 4.2em;
+  color: var(--saddle);
+  font-family: var(--font-display);
+  font-size: clamp(28px, 2.4vw, 36px);
+  font-style: normal;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+@media (max-width: 520px) {
+  .aim {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+}

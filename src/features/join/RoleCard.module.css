@@ -1,0 +1,64 @@
+.role {
+  overflow: hidden;
+  border-radius: var(--radius-md);
+  background: var(--surface);
+}
+.summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 24px 28px;
+  list-style: none;
+  cursor: pointer;
+}
+.summary::-webkit-details-marker {
+  display: none;
+}
+.name {
+  font-size: clamp(26px, 2.4vw, 32px);
+}
+.toggle {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 1.5px solid var(--forest);
+  border-radius: var(--radius-pill);
+  color: var(--forest);
+  transition: transform 0.3s;
+}
+.role[open] .toggle {
+  transform: rotate(45deg);
+}
+.body {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 24px;
+  padding: 0 28px 28px;
+  color: var(--muted);
+  font-size: 15.5px;
+}
+.label {
+  margin: 0 0 8px;
+  color: var(--saddle);
+  font-size: 13px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+.apply {
+  display: inline-block;
+  margin-top: 16px;
+  font-weight: 600;
+}
+.responsibilities {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  padding-left: 18px;
+}
+.responsibilities b {
+  color: var(--espresso);
+}

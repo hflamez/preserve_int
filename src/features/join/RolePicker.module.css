@@ -1,0 +1,51 @@
+.picker {
+  display: flex;
+  grid-column: 1 / -1;
+  flex-direction: column;
+  gap: 18px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.legend {
+  padding: 0 0 10px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.hint {
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 400;
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.chip {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 8px 18px;
+  border: 1.5px solid var(--forest);
+  border-radius: var(--radius-pill);
+  background: #fff;
+  color: var(--forest);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.chip:has(:checked) {
+  background: var(--forest);
+  color: var(--parch);
+}
+.chip:has(:focus-visible) {
+  outline: 3px solid var(--caramel);
+  outline-offset: 3px;
+}
+.error {
+  color: var(--danger);
+  font-size: 14px;
+  font-weight: 600;
+}

@@ -1,0 +1,6 @@
+.title {
+  font-size: clamp(50px, 8vw, 120px);
+}
+.lead {
+  max-width: 560px;
+}

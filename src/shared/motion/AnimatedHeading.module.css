@@ -1,0 +1,41 @@
+.word {
+  display: inline-block;
+  white-space: nowrap;
+}
+.letter {
+  display: inline-block;
+  opacity: 0;
+  filter: blur(14px);
+  transform: translateY(0.35em) scale(1.08);
+  animation: focus-in 0.9s var(--ease) forwards;
+  animation-delay: var(--delay);
+}
+.glow .letter {
+  animation:
+    focus-in 0.9s var(--ease) var(--delay) forwards,
+    glow 3.5s ease-in-out 1.8s infinite alternate;
+}
+@keyframes focus-in {
+  to {
+    opacity: 1;
+    filter: blur(0);
+    transform: none;
+  }
+}
+@keyframes glow {
+  from {
+    text-shadow: 0 0 0 rgb(194 137 86 / 0);
+  }
+  to {
+    text-shadow:
+      0 0 28px rgb(214 160 100 / 0.55),
+      0 0 2px rgb(255 233 194 / 0.6);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .letter {
+    opacity: 1;
+    filter: none;
+    transform: none;
+  }
+}

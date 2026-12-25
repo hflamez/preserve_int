@@ -1,0 +1,19 @@
+.title {
+  font-size: clamp(52px, 8vw, 112px);
+}
+.follow {
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+.followLabel {
+  color: var(--muted);
+  font-size: 12px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+.networks {
+  display: flex;
+  gap: 20px;
+  font-size: 18px;
+  font-weight: 700;
+}

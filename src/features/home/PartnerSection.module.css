@@ -1,0 +1,36 @@
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  gap: 14px;
+  min-height: 360px;
+  padding: 36px;
+  overflow: hidden;
+  background: var(--forest);
+  border-radius: var(--radius-lg);
+  text-decoration: none;
+}
+.card > * {
+  position: relative;
+}
+.image {
+  object-fit: cover;
+  transition: transform 0.9s var(--ease);
+}
+.card:hover .image {
+  transform: scale(1.06);
+}
+.card > .shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgb(4 32 15 / 0.1), rgb(4 32 15 / 0.9));
+}
+.title {
+  font-size: clamp(38px, 4vw, 56px);
+}
+.text {
+  max-width: 460px;
+  color: var(--cream);
+}

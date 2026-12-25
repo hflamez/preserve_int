@@ -1,0 +1,71 @@
+.card {
+  display: flex;
+  flex: 0 0 min(86%, 440px);
+  flex-direction: column;
+  min-height: 440px;
+  overflow: hidden;
+  border: 1px solid rgb(194 137 86 / 0.18);
+  border-radius: var(--radius-lg);
+  background: #0a3d24;
+  scroll-snap-align: start;
+}
+.media {
+  position: relative;
+}
+.still {
+  border-radius: 0;
+}
+.play {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  margin: auto;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: var(--caramel);
+  color: var(--deep);
+  cursor: pointer;
+}
+.body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 14px;
+  padding: 26px;
+}
+.quote {
+  /* Long testimonies scroll inside the card instead of stretching the whole row. */
+  max-height: 320px;
+  margin: 0;
+  overflow-y: auto;
+  color: var(--parch);
+  font-family: var(--font-serif);
+  font-size: 21px;
+  font-style: italic;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+}
+.quote::before {
+  content: '“';
+}
+.quote::after {
+  content: '”';
+}
+.written {
+  justify-content: center;
+}
+.written .quote {
+  font-size: 26px;
+}
+.author {
+  color: #d8c7a8;
+  font-size: 14px;
+}
+.author b {
+  color: var(--parch);
+}

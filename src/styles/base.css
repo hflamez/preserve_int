@@ -1,0 +1,76 @@
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+    min-width: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 88px;
+  }
+
+  html:has(dialog[open]) {
+    overflow: hidden;
+  }
+
+  body {
+    margin: 0;
+    background: var(--parch);
+    color: var(--espresso);
+    font: 16px/1.6 var(--font-body);
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3 {
+    margin: 0;
+    color: var(--tone-heading);
+    font-family: var(--font-display);
+    font-weight: 700;
+    line-height: 0.95;
+    text-transform: uppercase;
+    text-wrap: balance;
+  }
+
+  p {
+    margin: 0;
+  }
+
+  a {
+    color: var(--tone-accent);
+  }
+
+  a:hover {
+    color: var(--tone-accent-hover);
+  }
+
+  input,
+  textarea,
+  select,
+  button {
+    color: inherit;
+    font: inherit;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--caramel);
+    outline-offset: 3px;
+  }
+
+  [hidden] {
+    display: none !important;
+  }
+
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}

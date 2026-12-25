@@ -1,0 +1,42 @@
+.curtain {
+  position: fixed;
+  z-index: 80;
+  inset: 0;
+  background: var(--deep);
+}
+.curtain::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  right: 0;
+  left: 0;
+  height: 2px;
+  background: var(--caramel);
+  box-shadow: 0 0 24px var(--caramel);
+}
+.cover {
+  transform-origin: 50% 100%;
+  animation: cover 0.32s cubic-bezier(0.7, 0, 0.3, 1) both;
+}
+.cover::after {
+  animation: line 0.32s ease both;
+}
+.uncover {
+  transform-origin: 50% 0;
+  animation: uncover 0.38s cubic-bezier(0.7, 0, 0.3, 1) both;
+}
+@keyframes cover {
+  from {
+    transform: scaleY(0);
+  }
+}
+@keyframes uncover {
+  to {
+    transform: scaleY(0);
+  }
+}
+@keyframes line {
+  from {
+    transform: scaleX(0);
+  }
+}

@@ -1,0 +1,10 @@
+.card {
+  gap: 18px;
+  padding: clamp(28px, 4vw, 56px);
+}
+.card p {
+  max-width: 78ch;
+  color: var(--espresso);
+  font-size: 17.5px;
+  line-height: 1.75;
+}

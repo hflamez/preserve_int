@@ -1,0 +1,54 @@
+@layer ui {
+  .tabs {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 6px;
+    border-radius: 29px;
+    background: var(--sand);
+  }
+  .tab {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 46px;
+    padding: 0 22px;
+    border: 0;
+    border-radius: var(--radius-pill);
+    background: transparent;
+    color: var(--espresso);
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-decoration: none;
+    text-transform: uppercase;
+    cursor: pointer;
+  }
+  .tab[aria-selected='true'],
+  .tab[aria-pressed='true'],
+  .tab[aria-current='page'] {
+    background: var(--forest);
+    color: var(--parch);
+  }
+
+  /* Phones: one full-width row. Long labels wrap inside their tab instead of dropping to a second row. */
+  @media (max-width: 640px) {
+    .tabs {
+      display: flex;
+      flex-wrap: nowrap;
+      gap: 4px;
+      width: 100%;
+      padding: 5px;
+    }
+    .tab {
+      flex: 1 1 auto;
+      min-width: 0;
+      padding: 4px 8px;
+      font-size: 12.5px;
+      letter-spacing: 0.03em;
+      line-height: 1.25;
+      text-align: center;
+      text-wrap: balance;
+    }
+  }
+}

@@ -1,0 +1,53 @@
+@layer ui {
+  .container {
+    max-width: 1840px;
+    margin: 0 auto;
+    padding-inline: var(--gutter);
+  }
+
+  .section {
+    position: relative;
+    padding-block: clamp(64px, 8vw, 120px);
+  }
+  .sand {
+    background: var(--sand);
+  }
+  .forest {
+    overflow: hidden;
+    background: var(--forest);
+  }
+  .flushTop {
+    padding-top: 0;
+  }
+
+  .stack {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .split {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: clamp(32px, 5vw, 72px);
+  }
+  .split > * {
+    flex: 1 1 440px;
+  }
+  .alignStart {
+    align-items: flex-start;
+  }
+
+  .column {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+  }
+
+  .row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+}

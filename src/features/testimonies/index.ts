@@ -1,0 +1,1 @@
+export { ShareTestimonySection } from './ShareTestimonySection';
